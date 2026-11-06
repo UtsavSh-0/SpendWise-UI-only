@@ -9,17 +9,17 @@ SpendWise is designed to help users manage their spending through a clean, intui
 ### 1. Welcome Screen
 The onboarding screen introduces users to SpendWise with a clean design and a Get Started button.
 
-![Welcome Screen](pic/1.png)
+![Welcome Screen](pictures/1.png)
 
 ### 2. Login Screen
 A simple login interface featuring email and password fields, password recovery, account creation, and social login options.
 
-![Login Screen](pic/2.png)
+![Login Screen](pictures/2.png)
 
 ### 3. Home Dashboard
 The main dashboard provides an overview of monthly spending, expense distribution, and an option to add expenses.
 
-![Home Dashboard](pic/3.png)
+![Home Dashboard](pictures/3.png)
 
 ## ✨ Features
 
