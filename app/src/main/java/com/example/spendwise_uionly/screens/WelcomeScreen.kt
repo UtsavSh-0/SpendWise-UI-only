@@ -31,7 +31,10 @@ import androidx.compose.ui.unit.sp
 import com.example.spendwise_uionly.R
 
 @Composable
-fun WelcomeScr(modifier: Modifier = Modifier) {
+fun WelcomeScr(
+    modifier: Modifier = Modifier,
+    onGetStartedClick: () -> Unit = {}
+) {
 
     Column(
         modifier = modifier
@@ -97,7 +100,7 @@ fun WelcomeScr(modifier: Modifier = Modifier) {
             Spacer(modifier = Modifier.height(24.dp))
 
             Button(
-                onClick = { },
+                onClick = onGetStartedClick,
                 modifier = Modifier
                     .fillMaxWidth()
                     .height(56.dp),

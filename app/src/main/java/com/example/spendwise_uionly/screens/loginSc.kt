@@ -25,7 +25,10 @@ import androidx.compose.ui.unit.sp
 import com.example.spendwise_uionly.R
 
 @Composable
-fun Logon(modifier: Modifier = Modifier) {
+fun Logon(
+    modifier: Modifier = Modifier,
+    onLoginClick: () -> Unit = {}
+) {
 
     Column(
         modifier = modifier
@@ -118,7 +121,7 @@ fun Logon(modifier: Modifier = Modifier) {
         Text(text = "Forget Password?", fontSize = 14.sp, color = Color(0xFF86869E), textAlign = TextAlign.Right)
         Spacer(modifier = Modifier.height(20.dp))
         Button(
-            onClick = { /* Handle login button click */ },
+            onClick = onLoginClick,
             modifier = Modifier
                 .fillMaxWidth()
                 .height(56.dp),
