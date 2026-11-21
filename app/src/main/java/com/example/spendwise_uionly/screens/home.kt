@@ -13,9 +13,11 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -37,20 +39,8 @@ fun loginsc(modifier: Modifier = Modifier) {
             .background(color = Color.White)
             .padding(horizontal = 16.dp),
     ) {
-        Row(modifier = Modifier
-            .fillMaxWidth()
-            .padding(vertical = 16.dp),
-            horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically
-        )
-        {
-          Icon(imageVector = Icons.Default.Menu,
-              contentDescription = "Menu",
-              tint=Color(color = 0xFF000000),
-              modifier = Modifier.size(24.dp)
-              )
-            Spacer(modifier = modifier.height(4.dp))
-        }
+
+
         Text(
             text="Welcome Back!",
             fontSize = 39.sp,
@@ -93,20 +83,19 @@ fun loginsc(modifier: Modifier = Modifier) {
         Text(
             text = "Clothing : 7%"
         )
-        Spacer(modifier = modifier.height(40.dp))
-        Button(onClick = { /*TODO*/ },
-            modifier = modifier
-                .fillMaxWidth()
-                .height(56.dp),
-            colors= ButtonDefaults.buttonColors(containerColor = Color(0xFFFF8C42))) {
-            Text(text = "Add Expense", fontSize = 16.sp, fontWeight = FontWeight.Medium, color = Color.White
 
-            )
-        }
+
+//        Button(onClick = { /*TODO*/ },
+//            modifier = modifier
+//                .fillMaxWidth()
+//                .height(56.dp),
+//            colors= ButtonDefaults.buttonColors(containerColor = Color(0xFFFF8C42))) {
+//            Text(text = "Add Expense", fontSize = 16.sp, fontWeight = FontWeight.Medium, color = Color.White
+//
+//            )
+
         Spacer(modifier = modifier.height(20.dp))
-        Text(
-            text = " || Add Money                                                                                                                                                || Add Salary                                          || Add AutoPay                                                                                               || Add Bank to Fetch"
-        )
+
     }
 }
 

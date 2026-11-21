@@ -13,9 +13,9 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import com.example.spendwise_uionly.screens.MyScreen
 import com.example.spendwise_uionly.screens.Logon
 import com.example.spendwise_uionly.screens.WelcomeScr
-import com.example.spendwise_uionly.screens.loginsc
 import com.example.spendwise_uionly.ui.theme.SpendWiseUIOnlyTheme
 
 enum class Screen {
@@ -41,7 +41,7 @@ class MainActivity : ComponentActivity() {
                             Screen.LOGIN -> Logon(
                                 onLoginClick = { currentScreen = Screen.HOME }
                             )
-                            Screen.HOME -> loginsc()
+                            Screen.HOME -> MyScreen()
                         }
                     }
                 }
