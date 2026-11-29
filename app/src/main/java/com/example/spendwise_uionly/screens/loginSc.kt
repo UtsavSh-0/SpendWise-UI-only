@@ -22,16 +22,17 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.navigation.NavHostController
 import com.example.spendwise_uionly.R
 
 @Composable
 fun Logon(
-    modifier: Modifier = Modifier,
+    navController: NavHostController,
     onLoginClick: () -> Unit = {}
 ) {
 
     Column(
-        modifier = modifier
+        modifier = Modifier
             .fillMaxSize()
             .background(Color.White)
             .padding(horizontal = 24.dp),
@@ -149,8 +150,4 @@ fun Logon(
     }
 }
 
-@Preview(showBackground = true)
-@Composable
-fun LogonPreview() {
-    Logon()
-}
+

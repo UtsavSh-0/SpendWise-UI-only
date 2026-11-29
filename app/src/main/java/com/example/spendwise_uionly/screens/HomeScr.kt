@@ -5,12 +5,13 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.navigation.NavHostController
 
-@Preview
+
 @Composable
-fun MyScreen(modifier: Modifier = Modifier) {
+fun MyScreen(navController: NavHostController) {
     Scaffold(
-        modifier = modifier,
+        modifier = Modifier,
         topBar = { AppTopBar() },
         bottomBar = { AppBottomBar() },
         floatingActionButton = { FAB() }
