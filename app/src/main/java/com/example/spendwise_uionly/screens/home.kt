@@ -19,8 +19,11 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.DrawerValue
+import androidx.compose.material3.ModalNavigationDrawer
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.rememberDrawerState
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -34,13 +37,22 @@ import com.example.spendwise_uionly.R
 
 @Composable
 fun HomeScreen(modifier: Modifier = Modifier) {
-    Scaffold(
-        modifier = modifier,
-        topBar = { AppTopBar() },
-        bottomBar = { AppBottomBar() },
-        floatingActionButton = { FAB() }
-    ) { innerPadding ->
-        HomeScreenContent(modifier = Modifier.padding(innerPadding))
+    val drawerState = rememberDrawerState(initialValue = DrawerValue.Closed)
+
+    ModalNavigationDrawer(
+        drawerState = drawerState,
+        drawerContent = {
+            DrawerContent()
+        }
+    ) {
+        Scaffold(
+            modifier = modifier,
+            topBar = { AppTopBar(drawerState = drawerState) },
+            bottomBar = { AppBottomBar() },
+            floatingActionButton = { FAB() }
+        ) { innerPadding ->
+            HomeScreenContent(modifier = Modifier.padding(innerPadding))
+        }
     }
 }
 
